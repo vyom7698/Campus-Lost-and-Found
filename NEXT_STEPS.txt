@@ -1,0 +1,7 @@
+FIRST VERSION
+1. Run: python3 main.py
+2. Report one lost item and one found item with similar details.
+3. Choose option 5 to see the matching score.
+4. Try invalid menu choices and invalid dates.
+5. Do not publish real personal contact details or student IDs.
+6. Confirm individual-project permission with faculty before submission.

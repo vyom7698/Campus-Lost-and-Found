@@ -1,0 +1,3 @@
+item_id,report_type,item_name,category,description,location,date_reported,reporter_name,status,claimed_by
+I0001,LOST,Black Wallet,Other,Black leather wallet,Library,2026-12-07,Rahul,OPEN,
+I0002,FOUND,Black Wallet,Other,Black wallet found near library,Library,2026-12-07,Aman,RETURNED,Rahul
